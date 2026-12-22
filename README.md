@@ -30,7 +30,8 @@ Python, Streamlit, Pandas, Plotly
 - About 57% of restaurants offer online delivery
 
 ## Screenshot
-![Dashboard](<img width="1011" height="746" alt="Screenshot 2026-12-22 120415" src="https://github.com/user-attachments/assets/0653db3b-99ef-4b7c-a138-898990fc876d" />
+![Dashboard](<img width="1011" height="746" alt="Screenshot 2026-12-22 120415" src="https://github.com/user-attachments/assets/9e31631f-5989-4125-98fb-51fb0c13c993" />
+
 )
 
 ## Author
