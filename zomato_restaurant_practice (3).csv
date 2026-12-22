@@ -1,0 +1,301 @@
+Restaurant ID,Restaurant Name,City,Cuisines,Aggregate Rating,Votes,Average Cost for Two,Rating Color,Online Delivery,Table Booking
+1001,Coastal North Indian Hub 1,Mumbai,North Indian,3.6,2238,200,Yellow,Yes,Yes
+1002,Foodie Continental Restaurant 2,Mumbai,Continental,3.7,1723,300,Yellow,No,Yes
+1003,The Fast Food Restaurant 3,Delhi,Fast Food,2.3,401,400,Red,No,Yes
+1004,Green Desserts Bistro 4,Ahmedabad,Desserts,3.5,1486,1000,Yellow,Yes,Yes
+1005,The South Indian Cafe 5,Chennai,South Indian,4.2,671,400,Green,No,Yes
+1006,Little Chinese Corner 6,Mysore,Chinese,4.1,2286,300,Green,Yes,Yes
+1007,Curry Biryani Express 7,Bangalore,Biryani,3.9,875,600,Yellow,Yes,No
+1008,Royal Continental Grill 8,Delhi,Continental,3.8,1487,300,Yellow,No,Yes
+1009,Golden South Indian Palace 9,Bangalore,South Indian,3.8,2445,600,Yellow,Yes,Yes
+1010,Royal Italian Grill 10,Jaipur,Italian,2.7,1083,800,Orange,Yes,No
+1011,The Mexican Express 11,Jaipur,Mexican,4.5,7,1000,Green,Yes,Yes
+1012,Royal Italian House 12,Pune,Italian,3.7,288,800,Yellow,No,Yes
+1013,Curry Desserts Corner 13,Chennai,Desserts,3.6,828,350,Yellow,No,No
+1014,Green Continental Bistro 14,Mumbai,Continental,3.1,295,150,Orange,Yes,No
+1015,Foodie Desserts Cafe 15,Mumbai,Desserts,4.1,2343,1000,Green,No,No
+1016,Curry South Indian Corner 16,Hyderabad,South Indian,3.7,408,150,Yellow,Yes,Yes
+1017,Golden Continental Bistro 17,Hyderabad,Continental,4.2,313,600,Green,Yes,Yes
+1018,Curry Continental Palace 18,Mumbai,Continental,2.1,1557,150,Red,No,No
+1019,Big Desserts Corner 19,Kolkata,Desserts,2.6,2225,150,Orange,Yes,Yes
+1020,Coastal Cafe Bistro 20,Mysore,Cafe,2.5,766,200,Orange,Yes,No
+1021,Tasty Mexican Cafe 21,Mumbai,Mexican,3.7,2146,400,Yellow,No,Yes
+1022,Coastal Fast Food Restaurant 22,Chennai,Fast Food,4.5,43,600,Green,Yes,Yes
+1023,Foodie Continental Grill 23,Jaipur,Continental,3.1,1172,250,Orange,No,Yes
+1024,Tasty Italian Palace 24,Jaipur,Italian,4.1,2271,250,Green,Yes,No
+1025,Spice Italian Corner 25,Hyderabad,Italian,3.9,1138,150,Yellow,Yes,No
+1026,Spice Cafe Corner 26,Delhi,Cafe,4.0,615,800,Green,Yes,No
+1027,Little North Indian Bistro 27,Delhi,North Indian,4.4,865,300,Green,No,No
+1028,Royal Chinese Corner 28,Mysore,Chinese,3.1,1693,150,Orange,No,Yes
+1029,Tasty Chinese Cafe 29,Chennai,Chinese,3.0,1890,400,Orange,Yes,Yes
+1030,The Fast Food Kitchen 30,Hyderabad,Fast Food,3.9,1642,800,Yellow,Yes,No
+1031,Coastal Mexican Grill 31,Delhi,Mexican,3.5,1289,500,Yellow,Yes,No
+1032,Curry Continental Bistro 32,Mysore,Continental,3.5,812,400,Yellow,No,No
+1033,Little Italian Hub 33,Mumbai,Italian,3.6,790,500,Yellow,Yes,No
+1034,Foodie Desserts Express 34,Kolkata,Desserts,3.6,1324,600,Yellow,Yes,No
+1035,Green South Indian Cafe 35,Delhi,South Indian,4.0,967,350,Green,Yes,Yes
+1036,Big Continental Hub 36,Bangalore,Continental,4.2,2362,300,Green,No,No
+1037,Royal Chinese Grill 37,Hyderabad,Chinese,3.0,1746,300,Orange,No,Yes
+1038,The Continental Express 38,Jaipur,Continental,3.6,2294,1000,Yellow,No,No
+1039,Tasty Cafe Express 39,Delhi,Cafe,4.1,1989,300,Green,Yes,No
+1040,Urban Italian Hub 40,Hyderabad,Italian,3.5,630,300,Yellow,No,No
+1041,Curry Cafe Express 41,Jaipur,Cafe,3.7,85,1000,Yellow,Yes,No
+1042,Foodie Fast Food Cafe 42,Chennai,Fast Food,3.7,2475,300,Yellow,No,No
+1043,Golden North Indian Kitchen 43,Ahmedabad,North Indian,4.4,527,1000,Green,No,Yes
+1044,Curry Fast Food Palace 44,Mumbai,Fast Food,3.2,1343,400,Orange,No,No
+1045,Green Cafe Cafe 45,Mumbai,Cafe,3.9,169,150,Yellow,Yes,Yes
+1046,Coastal Chinese Restaurant 46,Hyderabad,Chinese,3.0,1515,250,Orange,Yes,Yes
+1047,Coastal South Indian Cafe 47,Chennai,South Indian,3.7,817,200,Yellow,Yes,No
+1048,Little South Indian Corner 48,Mysore,South Indian,3.5,287,800,Yellow,Yes,No
+1049,Little South Indian Palace 49,Ahmedabad,South Indian,3.1,726,800,Orange,No,No
+1050,Coastal Mexican Restaurant 50,Kolkata,Mexican,4.0,1003,600,Green,No,No
+1051,Golden Cafe Kitchen 51,Bangalore,Cafe,3.6,2446,350,Yellow,Yes,Yes
+1052,Tasty Fast Food Cafe 52,Hyderabad,Fast Food,3.8,75,200,Yellow,No,Yes
+1053,Tasty Mexican Palace 53,Chennai,Mexican,3.6,1446,600,Yellow,No,Yes
+1054,Big Continental Restaurant 54,Mumbai,Continental,3.3,1988,350,Orange,No,Yes
+1055,Tasty Italian House 55,Hyderabad,Italian,3.1,228,800,Orange,No,Yes
+1056,Urban Mexican Hub 56,Bangalore,Mexican,3.2,1961,200,Orange,No,Yes
+1057,Coastal North Indian Restaurant 57,Mysore,North Indian,3.3,2290,500,Orange,Yes,No
+1058,Little Cafe Cafe 58,Ahmedabad,Cafe,2.3,411,300,Red,No,Yes
+1059,Green Continental Palace 59,Delhi,Continental,3.5,1197,150,Yellow,No,No
+1060,Golden Continental Cafe 60,Mumbai,Continental,4.3,1746,200,Green,Yes,No
+1061,Foodie South Indian Palace 61,Delhi,South Indian,4.4,1803,200,Green,No,No
+1062,Urban Desserts Cafe 62,Jaipur,Desserts,3.5,1030,150,Yellow,Yes,No
+1063,Little North Indian Express 63,Mysore,North Indian,3.1,2402,500,Orange,Yes,No
+1064,Golden Fast Food Kitchen 64,Pune,Fast Food,3.8,1185,500,Yellow,No,Yes
+1065,Curry Italian Kitchen 65,Pune,Italian,4.3,2227,600,Green,Yes,No
+1066,Urban Cafe Kitchen 66,Mysore,Cafe,4.3,1799,600,Green,Yes,Yes
+1067,Foodie Desserts Palace 67,Chennai,Desserts,3.2,486,250,Orange,No,No
+1068,Tasty Cafe Hub 68,Ahmedabad,Cafe,3.7,564,200,Yellow,No,No
+1069,Foodie Italian Corner 69,Bangalore,Italian,4.3,1834,800,Green,No,No
+1070,The Biryani Express 70,Ahmedabad,Biryani,4.2,1687,150,Green,No,No
+1071,Golden Cafe Express 71,Delhi,Cafe,3.1,1808,200,Orange,Yes,Yes
+1072,Little Chinese Grill 72,Kolkata,Chinese,3.6,333,400,Yellow,No,No
+1073,Urban Desserts Bistro 73,Ahmedabad,Desserts,4.5,375,500,Green,No,Yes
+1074,Coastal North Indian House 74,Chennai,North Indian,3.3,2180,500,Orange,Yes,Yes
+1075,Foodie Mexican Palace 75,Mumbai,Mexican,3.2,1893,350,Orange,Yes,No
+1076,Foodie Desserts Palace 76,Chennai,Desserts,3.6,1742,350,Yellow,Yes,No
+1077,Spice South Indian Restaurant 77,Ahmedabad,South Indian,3.2,1626,350,Orange,Yes,No
+1078,Little Continental Kitchen 78,Chennai,Continental,3.8,565,200,Yellow,No,No
+1079,Golden Mexican Corner 79,Bangalore,Mexican,3.9,827,250,Yellow,No,Yes
+1080,Green Cafe Hub 80,Chennai,Cafe,3.8,313,250,Yellow,No,Yes
+1081,Urban North Indian Cafe 81,Kolkata,North Indian,3.0,1565,400,Orange,No,Yes
+1082,Urban Desserts House 82,Mysore,Desserts,3.8,1242,500,Yellow,Yes,Yes
+1083,Coastal Cafe House 83,Chennai,Cafe,3.7,2217,500,Yellow,No,Yes
+1084,Urban Mexican Corner 84,Ahmedabad,Mexican,3.5,972,400,Yellow,No,Yes
+1085,Spice Italian Corner 85,Kolkata,Italian,3.8,2450,150,Yellow,Yes,Yes
+1086,Coastal Continental Kitchen 86,Mysore,Continental,4.1,1350,250,Green,No,Yes
+1087,The Desserts Kitchen 87,Delhi,Desserts,2.2,979,1000,Red,Yes,No
+1088,Urban Chinese Express 88,Bangalore,Chinese,4.2,2107,1000,Green,Yes,Yes
+1089,Big Italian Express 89,Jaipur,Italian,3.5,447,600,Yellow,Yes,Yes
+1090,Golden Mexican Palace 90,Pune,Mexican,3.7,1565,1000,Yellow,No,No
+1091,Curry South Indian Corner 91,Mumbai,South Indian,3.3,1854,300,Orange,No,No
+1092,Urban South Indian Bistro 92,Kolkata,South Indian,3.6,1947,200,Yellow,Yes,No
+1093,The Biryani Hub 93,Mumbai,Biryani,3.7,505,500,Yellow,Yes,No
+1094,Golden Italian Corner 94,Mysore,Italian,3.2,448,400,Orange,Yes,No
+1095,Coastal Continental Palace 95,Mysore,Continental,3.9,2285,150,Yellow,Yes,Yes
+1096,Big Italian Kitchen 96,Chennai,Italian,3.6,290,250,Yellow,Yes,Yes
+1097,Spice Fast Food House 97,Kolkata,Fast Food,4.2,2447,200,Green,Yes,Yes
+1098,The Italian Hub 98,Mumbai,Italian,3.2,2103,200,Orange,Yes,No
+1099,Green Cafe House 99,Mysore,Cafe,2.5,842,350,Orange,No,No
+1100,Little South Indian Corner 100,Pune,South Indian,3.6,2054,800,Yellow,Yes,No
+1101,Urban Fast Food Hub 101,Bangalore,Fast Food,3.8,1715,350,Yellow,Yes,No
+1102,Curry Mexican Grill 102,Delhi,Mexican,3.3,1789,1000,Orange,Yes,No
+1103,The Biryani House 103,Chennai,Biryani,3.5,799,400,Yellow,Yes,Yes
+1104,Coastal Italian Restaurant 104,Delhi,Italian,3.2,2028,600,Orange,No,No
+1105,Urban Chinese Palace 105,Pune,Chinese,3.8,1446,800,Yellow,No,No
+1106,Curry North Indian Express 106,Bangalore,North Indian,2.3,2438,800,Red,Yes,No
+1107,Golden Continental House 107,Mysore,Continental,3.2,1411,200,Orange,Yes,Yes
+1108,Spice Cafe Corner 108,Ahmedabad,Cafe,3.6,1390,1000,Yellow,Yes,No
+1109,Urban Desserts Restaurant 109,Mumbai,Desserts,4.3,620,400,Green,Yes,No
+1110,Little Fast Food Grill 110,Chennai,Fast Food,3.5,1350,250,Yellow,Yes,No
+1111,Royal Biryani House 111,Jaipur,Biryani,4.2,791,300,Green,Yes,No
+1112,Curry Desserts House 112,Mumbai,Desserts,3.9,541,1000,Yellow,Yes,Yes
+1113,Green Chinese Grill 113,Mysore,Chinese,4.4,1172,600,Green,Yes,No
+1114,Golden Continental Hub 114,Ahmedabad,Continental,3.4,1569,800,Orange,Yes,Yes
+1115,Tasty Chinese Bistro 115,Mysore,Chinese,4.2,2118,200,Green,Yes,No
+1116,Curry Desserts Kitchen 116,Ahmedabad,Desserts,3.9,1436,150,Yellow,No,No
+1117,Royal Fast Food Kitchen 117,Hyderabad,Fast Food,4.5,1378,250,Green,No,No
+1118,Golden Cafe Hub 118,Delhi,Cafe,4.1,2252,1000,Green,Yes,No
+1119,Golden Italian Kitchen 119,Hyderabad,Italian,2.1,2052,1000,Red,Yes,Yes
+1120,Urban Fast Food Grill 120,Chennai,Fast Food,3.7,2149,400,Yellow,Yes,No
+1121,Big North Indian Bistro 121,Ahmedabad,North Indian,4.0,1417,300,Green,No,Yes
+1122,Royal Biryani Bistro 122,Bangalore,Biryani,3.6,1965,250,Yellow,No,Yes
+1123,Tasty Continental Kitchen 123,Chennai,Continental,3.5,2229,600,Yellow,Yes,No
+1124,The North Indian House 124,Pune,North Indian,4.2,1806,500,Green,No,No
+1125,Tasty Desserts Corner 125,Pune,Desserts,4.2,744,800,Green,Yes,Yes
+1126,Coastal Italian Hub 126,Pune,Italian,3.7,178,400,Yellow,No,Yes
+1127,Spice Fast Food House 127,Mumbai,Fast Food,3.3,2493,600,Orange,Yes,Yes
+1128,Urban Biryani Restaurant 128,Pune,Biryani,4.3,1528,600,Green,Yes,No
+1129,Urban Biryani Palace 129,Kolkata,Biryani,3.5,1590,800,Yellow,No,No
+1130,Big Mexican Express 130,Hyderabad,Mexican,4.1,1856,250,Green,Yes,No
+1131,Golden South Indian Cafe 131,Pune,South Indian,3.6,718,400,Yellow,Yes,Yes
+1132,Coastal Continental Bistro 132,Delhi,Continental,4.2,2264,250,Green,Yes,No
+1133,Foodie Cafe Grill 133,Kolkata,Cafe,4.0,308,600,Green,No,Yes
+1134,Royal Mexican Palace 134,Jaipur,Mexican,2.2,513,800,Red,Yes,Yes
+1135,Royal Continental Palace 135,Pune,Continental,3.4,2261,350,Orange,Yes,Yes
+1136,Spice Mexican Bistro 136,Mysore,Mexican,4.3,2313,150,Green,Yes,No
+1137,Green Mexican Hub 137,Hyderabad,Mexican,3.3,1242,600,Orange,No,No
+1138,Curry North Indian House 138,Mumbai,North Indian,3.2,1312,400,Orange,No,Yes
+1139,Curry Continental Cafe 139,Pune,Continental,3.1,1578,1000,Orange,Yes,No
+1140,Urban Biryani Hub 140,Mysore,Biryani,4.2,2042,150,Green,No,Yes
+1141,Golden Mexican Kitchen 141,Hyderabad,Mexican,3.7,1932,350,Yellow,Yes,No
+1142,Golden Italian Palace 142,Delhi,Italian,3.6,802,400,Yellow,Yes,No
+1143,The Cafe Corner 143,Jaipur,Cafe,3.1,401,500,Orange,No,Yes
+1144,Foodie Mexican House 144,Hyderabad,Mexican,3.5,1945,800,Yellow,Yes,No
+1145,Foodie Biryani Restaurant 145,Mysore,Biryani,3.8,2092,800,Yellow,No,No
+1146,Foodie Biryani Palace 146,Bangalore,Biryani,4.2,114,1000,Green,Yes,Yes
+1147,Coastal Cafe Bistro 147,Mysore,Cafe,3.3,997,150,Orange,Yes,Yes
+1148,Big Biryani House 148,Ahmedabad,Biryani,3.6,1936,150,Yellow,Yes,No
+1149,Foodie Desserts Cafe 149,Ahmedabad,Desserts,3.7,1087,1000,Yellow,Yes,No
+1150,Foodie Italian Corner 150,Jaipur,Italian,3.4,2007,400,Orange,No,No
+1151,Spice Mexican Palace 151,Mumbai,Mexican,4.4,604,350,Green,Yes,No
+1152,Urban Italian Restaurant 152,Ahmedabad,Italian,3.8,1117,250,Yellow,Yes,Yes
+1153,Golden Desserts House 153,Bangalore,Desserts,3.5,568,150,Yellow,No,No
+1154,Golden Continental Kitchen 154,Ahmedabad,Continental,4.0,2356,300,Green,Yes,No
+1155,Spice North Indian Palace 155,Delhi,North Indian,4.5,1190,150,Green,Yes,No
+1156,Green Cafe Bistro 156,Chennai,Cafe,4.5,1922,350,Green,No,Yes
+1157,Coastal Italian Hub 157,Ahmedabad,Italian,3.6,796,250,Yellow,No,No
+1158,Green Fast Food Express 158,Mumbai,Fast Food,3.1,1073,500,Orange,No,No
+1159,Tasty Mexican House 159,Chennai,Mexican,2.7,489,600,Orange,No,No
+1160,Curry Italian Grill 160,Mumbai,Italian,3.9,2486,400,Yellow,No,Yes
+1161,Spice Mexican Grill 161,Hyderabad,Mexican,2.8,2315,200,Orange,Yes,Yes
+1162,Spice Biryani Express 162,Delhi,Biryani,3.8,2095,600,Yellow,Yes,No
+1163,Coastal Mexican Bistro 163,Ahmedabad,Mexican,3.8,17,300,Yellow,Yes,No
+1164,Royal South Indian House 164,Pune,South Indian,3.9,1180,500,Yellow,No,No
+1165,Little Cafe Corner 165,Kolkata,Cafe,3.7,2213,250,Yellow,Yes,Yes
+1166,Little Fast Food Grill 166,Jaipur,Fast Food,2.5,1227,600,Orange,No,No
+1167,Coastal Continental Kitchen 167,Hyderabad,Continental,4.4,136,500,Green,Yes,Yes
+1168,Foodie South Indian Cafe 168,Mumbai,South Indian,3.2,186,500,Orange,Yes,Yes
+1169,Tasty Desserts House 169,Delhi,Desserts,3.9,1318,300,Yellow,Yes,No
+1170,Foodie Italian Kitchen 170,Chennai,Italian,3.9,1754,800,Yellow,No,No
+1171,Tasty Biryani House 171,Jaipur,Biryani,3.6,992,300,Yellow,No,Yes
+1172,The Fast Food Bistro 172,Jaipur,Fast Food,3.2,328,600,Orange,Yes,Yes
+1173,Foodie Fast Food Cafe 173,Chennai,Fast Food,4.1,2294,300,Green,No,No
+1174,Big Continental Cafe 174,Bangalore,Continental,3.5,998,1000,Yellow,No,Yes
+1175,Foodie Biryani Bistro 175,Jaipur,Biryani,3.2,2105,600,Orange,No,No
+1176,Coastal Biryani Hub 176,Hyderabad,Biryani,2.3,2271,1000,Red,No,Yes
+1177,Foodie Biryani Express 177,Hyderabad,Biryani,4.3,1387,350,Green,No,Yes
+1178,Spice Chinese Bistro 178,Pune,Chinese,4.4,245,800,Green,Yes,Yes
+1179,Coastal Chinese Restaurant 179,Kolkata,Chinese,3.8,1533,150,Yellow,No,No
+1180,Golden North Indian Hub 180,Bangalore,North Indian,3.5,1179,150,Yellow,Yes,Yes
+1181,The Desserts Hub 181,Mumbai,Desserts,3.1,1630,200,Orange,No,Yes
+1182,Curry Italian Hub 182,Hyderabad,Italian,4.4,387,500,Green,No,Yes
+1183,Spice Chinese Cafe 183,Bangalore,Chinese,4.2,395,800,Green,Yes,No
+1184,Spice North Indian Cafe 184,Chennai,North Indian,3.6,739,400,Yellow,Yes,No
+1185,Big Italian House 185,Mumbai,Italian,4.2,1363,500,Green,Yes,No
+1186,Spice South Indian Palace 186,Bangalore,South Indian,4.4,1629,400,Green,No,No
+1187,Big Biryani Bistro 187,Hyderabad,Biryani,3.6,1214,300,Yellow,Yes,No
+1188,Foodie Fast Food Corner 188,Delhi,Fast Food,3.3,26,350,Orange,No,Yes
+1189,Urban South Indian Restaurant 189,Delhi,South Indian,2.2,1454,800,Red,No,No
+1190,Golden Italian House 190,Bangalore,Italian,4.3,999,1000,Green,No,Yes
+1191,The Italian Palace 191,Delhi,Italian,3.5,1988,200,Yellow,Yes,No
+1192,Foodie Mexican Corner 192,Mysore,Mexican,3.6,1561,400,Yellow,No,Yes
+1193,Big Biryani Express 193,Chennai,Biryani,3.7,1312,350,Yellow,Yes,No
+1194,Little Italian Grill 194,Kolkata,Italian,3.5,2239,250,Yellow,Yes,No
+1195,Little Cafe Palace 195,Hyderabad,Cafe,4.4,2050,250,Green,Yes,No
+1196,Golden Fast Food Kitchen 196,Delhi,Fast Food,3.9,2080,500,Yellow,No,Yes
+1197,Curry Continental Bistro 197,Mumbai,Continental,4.0,1641,400,Green,Yes,Yes
+1198,Little Continental Restaurant 198,Chennai,Continental,3.7,1607,600,Yellow,Yes,No
+1199,Tasty Cafe Corner 199,Bangalore,Cafe,4.1,585,400,Green,No,Yes
+1200,Spice Cafe Corner 200,Jaipur,Cafe,2.3,188,200,Red,Yes,Yes
+1201,Royal Desserts Hub 201,Hyderabad,Desserts,3.1,1664,250,Orange,No,Yes
+1202,Urban Continental Grill 202,Mysore,Continental,3.2,261,1000,Orange,Yes,No
+1203,Coastal Continental Hub 203,Pune,Continental,3.8,2450,500,Yellow,Yes,No
+1204,The Cafe Bistro 204,Pune,Cafe,3.8,352,250,Yellow,Yes,No
+1205,Foodie Chinese Grill 205,Mumbai,Chinese,3.7,1737,250,Yellow,Yes,Yes
+1206,Royal Italian Cafe 206,Ahmedabad,Italian,3.7,44,600,Yellow,No,No
+1207,Spice Cafe Palace 207,Kolkata,Cafe,2.4,908,350,Red,Yes,No
+1208,The Cafe Grill 208,Delhi,Cafe,3.7,1102,800,Yellow,Yes,No
+1209,Tasty Continental Corner 209,Jaipur,Continental,3.0,137,600,Orange,Yes,No
+1210,Coastal Continental House 210,Mumbai,Continental,3.8,1758,250,Yellow,Yes,Yes
+1211,Tasty Mexican Grill 211,Bangalore,Mexican,3.7,1190,1000,Yellow,Yes,Yes
+1212,Little North Indian Hub 212,Kolkata,North Indian,3.3,1324,300,Orange,No,Yes
+1213,Big Italian Palace 213,Mysore,Italian,4.4,1655,800,Green,No,No
+1214,Golden Biryani Hub 214,Ahmedabad,Biryani,4.0,1472,200,Green,Yes,No
+1215,Little Cafe Kitchen 215,Hyderabad,Cafe,3.6,1992,400,Yellow,Yes,Yes
+1216,Little North Indian Palace 216,Ahmedabad,North Indian,4.0,833,250,Green,Yes,No
+1217,Curry Biryani Bistro 217,Mumbai,Biryani,3.9,1256,300,Yellow,Yes,Yes
+1218,Curry Cafe House 218,Hyderabad,Cafe,2.1,1412,200,Red,No,Yes
+1219,Little Fast Food House 219,Hyderabad,Fast Food,3.3,1572,250,Orange,Yes,Yes
+1220,Urban Chinese Bistro 220,Mysore,Chinese,3.8,1817,300,Yellow,Yes,Yes
+1221,Coastal Fast Food Restaurant 221,Mysore,Fast Food,3.8,1021,800,Yellow,No,Yes
+1222,Curry Continental Bistro 222,Chennai,Continental,2.5,985,600,Orange,Yes,No
+1223,The South Indian Grill 223,Mysore,South Indian,3.4,2333,500,Orange,Yes,No
+1224,Tasty North Indian Grill 224,Mumbai,North Indian,4.5,1635,800,Green,No,No
+1225,Golden South Indian Corner 225,Kolkata,South Indian,2.6,837,250,Orange,No,Yes
+1226,Coastal Fast Food Kitchen 226,Chennai,Fast Food,3.5,1862,1000,Yellow,No,Yes
+1227,The North Indian House 227,Mumbai,North Indian,3.6,1066,250,Yellow,No,Yes
+1228,Foodie Biryani Grill 228,Bangalore,Biryani,3.5,320,600,Yellow,No,Yes
+1229,Big Mexican Grill 229,Ahmedabad,Mexican,3.8,477,300,Yellow,Yes,Yes
+1230,Big Continental Hub 230,Bangalore,Continental,4.1,149,800,Green,Yes,No
+1231,Green Fast Food Grill 231,Hyderabad,Fast Food,3.1,220,250,Orange,Yes,No
+1232,Tasty Cafe Restaurant 232,Mumbai,Cafe,3.6,1516,300,Yellow,No,Yes
+1233,Spice Biryani Hub 233,Ahmedabad,Biryani,4.1,1009,250,Green,Yes,Yes
+1234,Urban Biryani Cafe 234,Jaipur,Biryani,4.2,1546,350,Green,Yes,No
+1235,Big North Indian Corner 235,Ahmedabad,North Indian,3.1,2133,500,Orange,No,Yes
+1236,Tasty South Indian Palace 236,Mysore,South Indian,2.5,540,300,Orange,No,No
+1237,Urban Biryani House 237,Pune,Biryani,4.1,451,250,Green,No,No
+1238,Royal Fast Food Palace 238,Pune,Fast Food,3.8,496,200,Yellow,Yes,Yes
+1239,Spice Chinese Hub 239,Pune,Chinese,3.6,1070,250,Yellow,No,Yes
+1240,Green Cafe Hub 240,Mumbai,Cafe,4.0,915,250,Green,No,Yes
+1241,Urban Mexican Corner 241,Mysore,Mexican,4.0,1821,250,Green,Yes,Yes
+1242,The North Indian Cafe 242,Ahmedabad,North Indian,2.2,1752,250,Red,Yes,No
+1243,Foodie Cafe Kitchen 243,Chennai,Cafe,3.0,1692,800,Orange,Yes,No
+1244,Curry Chinese Corner 244,Kolkata,Chinese,4.1,2231,150,Green,No,No
+1245,Foodie Mexican Grill 245,Pune,Mexican,3.2,1155,150,Orange,No,Yes
+1246,Curry South Indian Corner 246,Delhi,South Indian,3.7,903,1000,Yellow,Yes,Yes
+1247,Coastal Mexican House 247,Hyderabad,Mexican,3.6,1445,1000,Yellow,Yes,No
+1248,The Italian Restaurant 248,Jaipur,Italian,2.2,1962,150,Red,Yes,Yes
+1249,Golden Chinese Corner 249,Pune,Chinese,3.6,585,200,Yellow,Yes,No
+1250,Royal Mexican Grill 250,Kolkata,Mexican,4.1,2000,400,Green,No,Yes
+1251,Coastal Chinese Kitchen 251,Mysore,Chinese,2.3,2351,500,Red,Yes,No
+1252,Royal Continental Bistro 252,Mysore,Continental,2.6,1425,400,Orange,No,No
+1253,Foodie Italian Hub 253,Bangalore,Italian,3.6,202,500,Yellow,Yes,No
+1254,Foodie Fast Food Bistro 254,Ahmedabad,Fast Food,3.8,928,250,Yellow,Yes,No
+1255,Urban Biryani Corner 255,Bangalore,Biryani,3.0,312,800,Orange,No,Yes
+1256,Big Chinese Grill 256,Kolkata,Chinese,4.2,1681,800,Green,No,No
+1257,Urban Continental Palace 257,Chennai,Continental,2.1,20,500,Red,No,Yes
+1258,Foodie North Indian Palace 258,Mumbai,North Indian,3.3,1633,600,Orange,Yes,No
+1259,Coastal Biryani Kitchen 259,Delhi,Biryani,3.7,931,350,Yellow,Yes,Yes
+1260,Curry Biryani Grill 260,Mumbai,Biryani,2.7,1590,800,Orange,No,Yes
+1261,Royal Italian Bistro 261,Ahmedabad,Italian,4.3,2345,1000,Green,No,Yes
+1262,Tasty Continental Corner 262,Delhi,Continental,3.7,610,1000,Yellow,Yes,Yes
+1263,Curry Desserts Bistro 263,Kolkata,Desserts,4.2,2411,800,Green,No,Yes
+1264,Golden Mexican Corner 264,Delhi,Mexican,3.9,418,350,Yellow,No,No
+1265,Curry Cafe Corner 265,Kolkata,Cafe,3.6,1650,150,Yellow,Yes,Yes
+1266,Green Italian House 266,Ahmedabad,Italian,3.0,2018,200,Orange,No,No
+1267,Golden Italian Corner 267,Pune,Italian,4.2,1672,600,Green,Yes,Yes
+1268,Green Italian Kitchen 268,Mumbai,Italian,3.8,716,300,Yellow,Yes,Yes
+1269,Green North Indian Corner 269,Ahmedabad,North Indian,3.6,512,150,Yellow,No,No
+1270,Spice Cafe Hub 270,Delhi,Cafe,3.6,375,350,Yellow,Yes,Yes
+1271,Foodie Continental House 271,Mysore,Continental,3.8,87,150,Yellow,Yes,Yes
+1272,Foodie Italian Palace 272,Hyderabad,Italian,3.4,1547,400,Orange,Yes,No
+1273,Little Desserts Restaurant 273,Chennai,Desserts,3.5,1537,800,Yellow,No,No
+1274,Royal Cafe Grill 274,Mumbai,Cafe,3.4,1228,300,Orange,Yes,Yes
+1275,Curry Fast Food Hub 275,Mysore,Fast Food,4.3,1067,500,Green,Yes,Yes
+1276,Little Continental Grill 276,Pune,Continental,3.7,1234,250,Yellow,Yes,No
+1277,Green Cafe Corner 277,Mumbai,Cafe,3.1,1379,200,Orange,Yes,No
+1278,Coastal Biryani Bistro 278,Kolkata,Biryani,2.3,2395,1000,Red,No,Yes
+1279,The South Indian Hub 279,Jaipur,South Indian,4.0,567,300,Green,No,Yes
+1280,Tasty Chinese Cafe 280,Pune,Chinese,3.8,24,600,Yellow,Yes,Yes
+1281,Golden South Indian Cafe 281,Ahmedabad,South Indian,3.7,24,150,Yellow,No,Yes
+1282,Royal Desserts Bistro 282,Pune,Desserts,3.8,1415,350,Yellow,No,No
+1283,Little South Indian House 283,Delhi,South Indian,3.6,1388,500,Yellow,No,No
+1284,Big Continental Kitchen 284,Pune,Continental,3.4,542,300,Orange,Yes,Yes
+1285,Little North Indian Kitchen 285,Pune,North Indian,3.8,201,200,Yellow,Yes,Yes
+1286,Curry Cafe Bistro 286,Kolkata,Cafe,3.7,43,350,Yellow,No,Yes
+1287,Tasty South Indian Grill 287,Kolkata,South Indian,3.6,2499,300,Yellow,Yes,No
+1288,Spice Italian Bistro 288,Kolkata,Italian,3.9,965,150,Yellow,Yes,No
+1289,Tasty South Indian Express 289,Delhi,South Indian,3.8,1875,350,Yellow,Yes,Yes
+1290,Royal North Indian House 290,Delhi,North Indian,3.1,192,150,Orange,No,No
+1291,Tasty Mexican Hub 291,Ahmedabad,Mexican,3.3,1644,600,Orange,No,No
+1292,Coastal South Indian Express 292,Delhi,South Indian,3.3,2424,600,Orange,Yes,No
+1293,Curry Mexican Express 293,Pune,Mexican,3.3,2004,200,Orange,Yes,Yes
+1294,Golden Biryani Grill 294,Chennai,Biryani,3.7,922,400,Yellow,Yes,No
+1295,Little Cafe House 295,Hyderabad,Cafe,3.7,228,150,Yellow,No,No
+1296,Curry South Indian Cafe 296,Delhi,South Indian,3.6,2259,500,Yellow,Yes,No
+1297,Curry Mexican Hub 297,Ahmedabad,Mexican,3.7,77,200,Yellow,Yes,Yes
+1298,The Mexican Kitchen 298,Mumbai,Mexican,3.9,1873,400,Yellow,Yes,No
+1299,Spice Desserts Corner 299,Pune,Desserts,3.8,404,300,Yellow,No,No
+1300,Tasty Desserts Restaurant 300,Jaipur,Desserts,4.2,1681,200,Green,Yes,Yes
